@@ -27,8 +27,9 @@ dist/
 .env.local
 uploads/
 evidence_vault/
-models_store/*.joblib
-models_store/*.pkl
+models_store/
+datasets/
+.tmp_test_env/
 logs/
 *.log
 
